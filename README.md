@@ -17,8 +17,12 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/app-window.png" width="466" alt="TUF Light Control 窗口：主机灯光开关与当前 Aura 状态">
+  <a href="docs/VALIDATION.md"><img src="docs/images/verified-lighting.png" width="1040" alt="真实控制窗口和单机实测。GameSDK 枚举了内存 8、主板 4、主板灯带 120、显卡 4 个逻辑灯。窗口在 154 毫秒时可见，159 毫秒时开关可用，关闭窗口后 TufLight 进程数为零。"></a>
 </p>
+
+[查看原始窗口截图](docs/images/app-window.png) · [查看这台主机的实测记录](docs/VALIDATION.md)
+
+图中每个绿点代表 ASUS GameSDK 在这台 Windows 11 主机上枚举的一个逻辑灯。2026 年 8 月 23 日的测试分别验证了开灯、关灯和退出，关闭窗口后 TufLight 自身的进程数为零；灯光控制依赖本机的 ASUS GameSDK 服务。
 
 想临时关掉机箱灯光时，打开这个小窗口，点一下滑块即可。TUF Light Control 通过本机 ASUS GameSDK 服务控制 Aura 灯光；开灯时归还控制权，让 ASUS 恢复默认灯效。
 
